@@ -12,7 +12,7 @@ portfolio/
 ├── assets/          (put your CV PDF here)
 └── README.md
 ```
-
+**Live Demo:** krishnathakur892002-hub/portfolio
 ## 1. Make it yours
 
 1. Open `index.html` in VS Code and search for `Your Name`, `[` (square brackets) and `example.com`. Replace every placeholder with your real information.
