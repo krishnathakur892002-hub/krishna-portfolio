@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name | Web Designer &amp; Frontend Developer</title>
+  <meta name="description" content="Personal portfolio of Your Name - web design, frontend development and WordPress development.">
+  <meta name="theme-color" content="#0d1321">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <!-- Bootstrap 5 + Font Awesome + Google Fonts (all via CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Your own styles -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="90" tabindex="0">
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#home">Krishna</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section id="home" class="hero d-flex align-items-center">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-7 order-2 order-lg-1 text-center text-lg-start">
+            <p class="hero-hello mb-2">Hello, I'm</p>
+            <h1 class="hero-title">Krishna</h1>
+            <h2 class="hero-role">Web Designer &amp; Frontend Developer</h2>
+            <!-- EDIT: write 2-3 sentences about yourself -->
+            <p class="hero-text">
+              I design and build clean, responsive websites with HTML, CSS, JavaScript, PHP and WordPress.
+              [Replace this text with your own short professional introduction.]
+            </p>
+            <div class="d-flex flex-wrap gap-3 justify-content-center justify-content-lg-start">
+              <!-- EDIT: put your CV file in the assets folder and update the file name -->
+              <a href="assets/Krishna Resume .pdf" download class="btn btn-accent btn-lg">
+                <i class="fa-solid fa-download me-2"></i>Download CV
+              </a>
+              <a href="#contact" class="btn btn-outline-light btn-lg">Contact me</a>
+            </div>
+          </div>
+          <div class="col-lg-5 order-1 order-lg-2 text-center">
+            <div class="hero-photo">
+              <!-- EDIT: replace with your own photo (square, at least 600x600px) -->
+              <img src="assets/img-resume.jpeg" alt="Portrait of Your Name" width="420" height="420">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About me</h2>
+        <div class="row g-5">
+          <div class="col-lg-7 reveal">
+            <!-- EDIT: write your real story -->
+            <p>
+              [Write a short introduction about yourself here: who you are, where you are from and what
+              you enjoy about building websites.]
+            </p>
+            <p>
+              [Write about your career goals here: the kind of work you want to do and the skills you want to grow.]
+            </p>
+          </div>
+          <div class="col-lg-5 reveal">
+            <div class="info-card">
+              <h3 class="h5 mb-3">Quick facts</h3>
+              <ul class="list-unstyled mb-0">
+                <li class="mb-3"><i class="fa-solid fa-graduation-cap"></i>
+                  <span><strong>Education</strong><br>[BCA / Neelkanth Vidyapeeth Meerut / 2026]</span></li>
+                <li class="mb-3"><i class="fa-solid fa-briefcase"></i>
+                  <span><strong>Background</strong><br>[Completed Web Development Training at Arena Animation, Aptech.]</span></li>
+                <li class="mb-3"><i class="fa-solid fa-bullseye"></i>
+                  <span><strong>Career goal</strong><br>[To become a skilled Frontend Developer and build modern, responsive websites.]</span></li>
+                <li><i class="fa-solid fa-location-dot"></i>
+                  <span><strong>Location</strong><br>[Meerut, Uttar Pradesh, India]</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <p class="section-sub">Tools and technologies I work with.</p>
+        <div class="row g-4">
+          <div class="col-6 col-md-4 col-lg-3 reveal"><div class="skill-card"><i class="fa-brands fa-html5"></i><span>HTML5</span></div></div>
+          <div class="col-6 col-md-4 col-lg-3 reveal"><div class="skill-card"><i class="fa-brands fa-css3-alt"></i><span>CSS3</span></div></div>
+          <div class="col-6 col-md-4 col-lg-3 reveal"><div class="skill-card"><i class="fa-brands fa-js"></i><span>JavaScript</span></div></div>
+          <div class="col-6 col-md-4 col-lg-3 reveal"><div class="skill-card"><i class="fa-brands fa-bootstrap"></i><span>Bootstrap</span></div></div>
+          <div class="col-6 col-md-4 col-lg-3 reveal"><div class="skill-card"><i class="fa-brands fa-wind"></i><span>Tailwind CSS3</span></div></div>
+          <div class="col-6 col-md-4 col-lg-3 reveal"><div class="skill-card"><i class="fa-brands fa-php"></i><span>PHP</span></div></div>
+          <div class="col-6 col-md-4 col-lg-3 reveal"><div class="skill-card"><i class="fa-solid fa-database"></i><span>MySQL</span></div></div>
+          <div class="col-6 col-md-4 col-lg-3 reveal"><div class="skill-card"><i class="fa-brands fa-wordpress"></i><span>WordPress</span></div></div>
+          <div class="col-6 col-md-4 col-lg-3 reveal"><div class="skill-card"><i class="fa-solid fa-wand-magic-sparkles"></i><span>Photoshop</span></div></div>
+          <div class="col-6 col-md-4 col-lg-3 reveal"><div class="skill-card"><i class="fa-solid fa-pen-nib"></i><span>Illustrator</span></div></div>
+          <div class="col-6 col-md-4 col-lg-3 reveal"><div class="skill-card"><i class="fa-brands fa-github"></i><span>Git Hub</span></div></div>
+          <div class="col-6 col-md-4 col-lg-3 reveal"><div class="skill-card"><i class="fa-solid fa-code"></i><span>Visual Studio Code</span></div></div>
+          <div class="col-6 col-md-4 col-lg-3 reveal"><div class="skill-card"><i class="fa-solid fa-server"></i><span>XAMPP</span></div></div>
+
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-sub">A selection of my web development work.</p>
+        <!--
+          EDIT: These are PLACEHOLDER cards. For each real project:
+          1. Add a screenshot to the images folder (16:10 ratio, e.g. 800x500)
+          2. Change the img src, title, description and tags
+          3. Put your real link in the Live Demo href
+          Copy a whole <div class="col-md-6 col-lg-4"> block to add more projects.
+        -->
+        <div class="row g-4">
+
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="project-card">
+              <img src="assets/Project-1.jpg" alt="Screenshot placeholder for Project 1" loading="lazy" width="" height="">
+              <div class="project-body">
+                <h3 class="h5">Project Name 1</h3>
+                <p>"Designed and developed a modern bakery website featuring attractive cake collections, product showcases, promotional banners, and a clean user-friendly layout. Focused on creating an engaging design and smooth browsing experience for customers."</p>
+                <p class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></p>
+                <a href="https://github.com/krishnathakur892002-hub" target="_blank" rel="noopener" class="btn btn-sm btn-outline-accent">
+                  <i class="fa-solid fa-arrow-up-right-from-square me-2"></i>View Project</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="project-card">
+              <img src="assets/Project-2.jpg" alt="Screenshot placeholder for Project 2" loading="lazy" width="800" height="500">
+              <div class="project-body">
+                <h3 class="h5">Project Name 2</h3>
+                <p>"Developed an online cake shop website where customers can explore different cake designs, personalized cakes, and delivery options. Created an attractive product layout with a responsive design and easy navigation."</p>
+                <p class="tags"><span>PHP</span><span>MySQL</span><span>Bootstrap</span></p>
+                <a href="https://github.com/krishnathakur892002-hub" target="_blank" rel="noopener" class="btn btn-sm btn-outline-accent">
+                  <i class="fa-solid fa-arrow-up-right-from-square me-2"></i>View Project</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 reveal">
+            <article class="project-card">
+              <img src="assets/Template-3.jpg" alt="Screenshot placeholder for Project 3" loading="lazy" width="800" height="500">
+              <div class="project-body">
+                <h3 class="h5">Project Name 3</h3>
+                <p>Designed and developed a modern fitness club website featuring workout programs, gym facilities, fitness images, and membership information. Created an attractive user interface with responsive layouts to provide visitors with a smooth browsing experience.</p>
+                <p class="tags"><span>WordPress</span><span>Photoshop</span></p>
+                <a href="https://github.com/krishnathakur892002-hub" target="_blank" rel="noopener" class="btn btn-sm btn-outline-accent">
+                  <i class="fa-solid fa-arrow-up-right-from-square me-2"></i>View Project</a>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SERVICES ===================== -->
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Services</h2>
+        <p class="section-sub">How I can help you.</p>
+        <div class="row g-4">
+          <div class="col-md-4 reveal">
+            <div class="service-card">
+              <i class="fa-solid fa-pen-ruler"></i>
+              <h3 class="h5">Web Design</h3>
+              <p>Clean, modern layouts that look good on every screen and are easy for visitors to use.</p>
+            </div>
+          </div>
+          <div class="col-md-4 reveal">
+            <div class="service-card">
+              <i class="fa-solid fa-code"></i>
+              <h3 class="h5">Frontend Development</h3>
+              <p>Responsive websites built with HTML, CSS, JavaScript and Bootstrap.</p>
+            </div>
+          </div>
+          <div class="col-md-4 reveal">
+            <div class="service-card">
+              <i class="fa-brands fa-wordpress"></i>
+              <h3 class="h5">WordPress Development</h3>
+              <p>WordPress websites that you can manage and update yourself.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <p class="section-sub">Have a project in mind? Send me a message.</p>
+        <div class="row g-5">
+
+          <div class="col-lg-5 reveal">
+            <ul class="list-unstyled contact-list">
+              <li>
+                <i class="fa-solid fa-envelope"></i>
+                <!-- EDIT: your email -->
+                <a href="mailto:youremail@example.com">krishnathakur892002@gmail.com</a>
+              </li>
+              <li>
+                <i class="fa-solid fa-location-dot"></i>
+                <span>[Meerut, India]</span>
+              </li>
+            </ul>
+            <!-- EDIT: replace each # with your real profile link -->
+            <div class="social" aria-label="Social media links">
+              <a href="https://github.com/krishnathakur892002-hub" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="https://www.linkedin.com/in/krishna-thakur-149524443" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              
+            </div>
+          </div>
+
+          <div class="col-lg-7 reveal">
+            <!-- EDIT: replace YOUR_FORM_ID with your Formspree form ID (see README) -->
+            <form id="contactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+              <div class="mb-3">
+                <label for="name" class="form-label">Name</label>
+                <input type="text" class="form-control" id="name" name="name" required>
+                <div class="invalid-feedback">Please enter  Name.</div>
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" name="email" required>
+                <div class="invalid-feedback">Please enter a valid email address.</div>
+              </div>
+              <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea class="form-control" id="message" name="message" rows="5" required></textarea>
+                <div class="invalid-feedback">Please write a message.</div>
+              </div>
+              <button type="submit" class="btn btn-accent btn-lg">
+                <i class="fa-solid fa-paper-plane me-2"></i>Send message
+              </button>
+              <div id="formStatus" class="mt-3" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+      <p class="mb-0">&copy; <span id="year">2026</span> Your Name. All rights reserved.</p>
+      <div class="social" aria-label="Social media links">
+        <a href="https://github.com/krishnathakur892002-hub" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://linkedin.com/in/your-username" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
