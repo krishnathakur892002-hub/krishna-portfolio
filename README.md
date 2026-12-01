@@ -12,7 +12,7 @@ portfolio/
 ├── assets/          (put your CV PDF here)
 └── README.md
 ```
-**Live Demo:** https://vercel.com/thakurjii/krishna-portfolio
+**Live Demo:** https://krishna-portfolio-rouge-zeta.vercel.app/
 ## 1. Make it yours
 
 1. Open `index.html` in VS Code and search for `Your Name`, `[` (square brackets) and `example.com`. Replace every placeholder with your real information.
